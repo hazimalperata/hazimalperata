@@ -3,7 +3,7 @@
   <img src="https://raw.githubusercontent.com/hazimalperata/hazimalperata/main/assets/header-light.svg" alt="Hazim Alper Ata. Product engineer. Web, mobile and everything underneath." width="100%">
 </picture>
 
-I'm a product engineer in Bursa, Türkiye. I make the product decisions and build all of it: web, mobile, the backend and the infrastructure underneath.
+I'm a product engineer in Bursa, Türkiye&nbsp;<img src="https://raw.githubusercontent.com/hazimalperata/hazimalperata/main/assets/flag-tr.svg" alt="Flag of Türkiye" height="14">. I make the product decisions and build all of it: web, mobile, the backend and the infrastructure underneath.
 
 At [Tersane Dijital](https://tersanedijital.com) I build and ship mobile and web apps. At [1likte](https://1likte.com) I'm the CTO, and I built the platform from scratch.
 
