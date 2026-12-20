@@ -21,7 +21,7 @@ At [Tersane Dijital](https://tersanedijital.com) I build and ship mobile and web
 
 **[Lonesome](https://github.com/hazimalperata/lonesome)** is a small now-playing widget for Windows. It takes its colours from the album cover and never takes focus from what you are doing. [Download it](https://github.com/hazimalperata/lonesome/releases/latest).
 
-**[react-window-modals](https://github.com/hazimalperata/react-window-modals)** gives React apps window modals you can drag and resize. It is headless, so the styling is yours.
+**[react-floating-windows](https://github.com/hazimalperata/react-floating-windows)** gives React apps floating windows you can drag, resize, snap and move from the keyboard. It ships no styles, so the look is yours. [Try it live](https://hazimalperata.github.io/react-floating-windows/).
 
 ### What I work with
 
